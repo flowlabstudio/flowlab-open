@@ -64,13 +64,15 @@ The app existed before as a private project. During the contest period we added:
 - the **AI Coach** with Firebase AI Logic hybrid inference (on-device first, cloud fallback) and App Check;
 - the two Coach features above, with schema-constrained JSON output and content/safety rules (including the crisis path that never calls the AI);
 - an **ES / EN interface** (`public/i18n.js`, `public/i18n-en.js`, `public/i18n-ayudas.js`) with browser-language suggestion;
+- the **Freestyle School** and its games, and the **beat creator** (pad grid and step sequencer) with sample packs and a 2:30 composer;
 - full backing tracks, the AI battle, image prompts, offline hints, the voice-take editor and graffiti mode;
+- an installable **PWA** with offline mode and an automated browser test suite;
 - a tightened **CSP** and an updated **privacy page** that explains exactly what leaves the device and when;
 - this open-source edition (commercial plans, analytics and personal data removed).
 
 ## Pre-existing work, tools and media
 
-- **Pre-existing:** the recording studio, lyrics workspace, pad sequencer and freestyle school existed as a private project before the contest.
+- **Pre-existing:** before the contest, FlowLab Studio was a private vocal studio: microphone recording with effects and autotune, a take history, a lyric editor with a syllable counter and rhyme finder, a 2-track mixer with metronome and a first word game (Univocal).
 - **Tools:** developed with AI coding assistants (Claude Code).
 - **Media:** the backing tracks in `public/assets/bases/` were generated with Google Flow Music and the images in `public/assets/img/` with Google Flow. The drum samples are CC0, the instrument samples are CC BY 3.0 (FluidR3_GM) and the loading image was made with Canva. See [NOTICE](NOTICE).
 
